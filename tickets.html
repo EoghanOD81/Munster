@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Munster Rugby Football Club</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="munsterstyles.css" rel="stylesheet">
+
+<script src="main.js" defer></script>
+</head>
+
+
+  <body class="body">
+      <div class="container">
+        <div class="logo">
+            <a href="index.html"><img src="images/munster_rugby_logo.png" alt="home page"></a>
+            </div>
+        <nav class="nav" aria-label="Main navigation">
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">☰</button>
+          <ul id="nav-links">
+            <li><a href="tickets.html">Match Tickets</a></li>
+            <li><a href="classic.html">Classic Match</a></li>
+            <li><a href="nextmatch.html">Next Match</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </nav>
+        <div class="header"><h1>MATCH TICKETS</h1></div>
+        <div class="banner"> <img src="images/tickets-banner-image.png" alt="Thev red army in full voice"></div>
+        
+        <div class="content1">
+          <h4>Request tickets to watch Munster v Sharks at Thomand Park</h4>
+          <p>Fill out the form below to request tickets for the upcoming game against the Sharks.
+            We will do our best to accomodate your request but some games have more availability then others.</p>
+
+<form onsubmit="return validateForm()">
+  <label for="name">Name:</label><input type="text" id="name" name="name">
+  <label for="Email">Email:</label><input type="email" id="Email" name="Email">
+  <label for="Phone">Phone:</label><input type="tel" id="Phone" name="Phone">
+  <label for="qty">Number of tickets:</label><input type="number" id="qty" name="qty" min="1">
+
+  <p><br><b>Which stand(s) would you like ticket(s) for?</b></p>
+  <input type="checkbox" name="stand" value="north"> North Stand
+  <input type="checkbox" name="stand" value="south"> South Stand
+  <input type="checkbox" name="stand" value="east"> East Stand
+  <input type="checkbox" name="stand" value="west"> West Stand
+
+  <textarea name="info" rows="6"
+    placeholder="Any other information here"></textarea>
+
+  <input type="submit" value="Submit Request">
+  <input type="reset" value="Reset">
+</form>
+        </div>
+
+        
+        <div class="content2">
+              <h4>Thomond Park Stadium</h4>
+              <p>Cratloe Road, Limerick, V94 XWK5, Ireland<br>
+              <b>e:</b> thomondpark.ie <b>ph:</b> +353 (61) 421 100</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2419.2113832834775!2d-8.645064723580004!3d52.6742205248005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x485b5cf632418885%3A0x8123201c4043a703!2sThomond%20Park!5e0!3m2!1sen!2sie!4v1797889904835!5m2!1sen!2sie"
+            width="600" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+
+
+        <div class="footer">
+            <img src="images/sm_icons.png" alt="instagram and ticktock icons">
+        </div>
+    </div>
+
+
+
+  </body>
+</html>
